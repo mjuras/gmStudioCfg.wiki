@@ -1,0 +1,1 @@
+System Metalang files define the VB6/ASP language elements and operations that are recognized by the tool as well as how they are expressed in translations.
